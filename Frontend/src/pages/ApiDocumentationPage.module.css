@@ -1,0 +1,437 @@
+.apiDocPage {
+  padding: 2rem 0;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.header h1 {
+  color: #1e3a8a;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  color: #64748b;
+  font-size: 1.1rem;
+}
+
+/* Introduction */
+.intro,
+.authenticationGuide,
+.flowSection,
+.notesSection {
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  border-left: 4px solid #3b82f6;
+}
+
+.intro h2,
+.authenticationGuide h2,
+.flowSection h2,
+.notesSection h2 {
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.intro p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* Authentication Guide */
+.authTypes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.authCard {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.authCard h3 {
+  color: #1e3a8a;
+  margin-bottom: 0.5rem;
+}
+
+.authCard p {
+  color: #64748b;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.authCard code {
+  background: #f1f5f9;
+  padding: 0.75rem;
+  border-radius: 6px;
+  display: block;
+  font-size: 0.85rem;
+  color: #1e293b;
+  word-break: break-all;
+  border-left: 3px solid #3b82f6;
+}
+
+/* Endpoints List */
+.endpointsList h2 {
+  color: #1e3a8a;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+}
+
+.categorySection {
+  margin-bottom: 2rem;
+}
+
+.categoryTitle {
+  color: #1e3a8a;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #3b82f6;
+}
+
+.endpointCard {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.endpointHeader {
+  padding: 1.5rem;
+  background: #f8fafc;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.endpointHeader:hover {
+  background: #f1f5f9;
+}
+
+.methodPath {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex: 1;
+}
+
+.method {
+  font-weight: bold;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  min-width: 60px;
+  text-align: center;
+  color: white;
+}
+
+.method.post {
+  background: #10b981;
+}
+
+.method.get {
+  background: #3b82f6;
+}
+
+.method.patch {
+  background: #f59e0b;
+}
+
+.method.delete {
+  background: #ef4444;
+}
+
+.path {
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.95rem;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.description {
+  flex: 1;
+  color: #64748b;
+  font-size: 0.95rem;
+  margin: 0 1rem;
+}
+
+.expandBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #3b82f6;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+}
+
+/* Endpoint Details */
+.endpointDetails {
+  padding: 2rem;
+  border-top: 1px solid #e2e8f0;
+  background: #ffffff;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.section h4 {
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+}
+
+.authInfo {
+  background: #f8fafc;
+  padding: 1rem;
+  border-radius: 6px;
+  border-left: 3px solid #3b82f6;
+}
+
+.authInfo code {
+  color: #1e293b;
+  font-family: 'Monaco', 'Courier New', monospace;
+  word-break: break-all;
+}
+
+/* Parameter Table */
+.paramTable {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.paramTable thead {
+  background: #f1f5f9;
+}
+
+.paramTable th {
+  padding: 1rem;
+  text-align: left;
+  color: #1e3a8a;
+  font-weight: 600;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.paramTable td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  color: #475569;
+}
+
+.paramName {
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-weight: 500;
+  color: #1e293b;
+}
+
+.paramType {
+  background: #f8fafc;
+  color: #3b82f6;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+.paramRequired {
+  font-weight: 500;
+}
+
+/* Code Blocks */
+.codeBlock {
+  position: relative;
+  background: #1e293b;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.codeBlock pre {
+  margin: 0;
+  padding: 1.5rem;
+  color: #e2e8f0;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  overflow-x: auto;
+}
+
+.codeBlock code {
+  color: inherit;
+}
+
+.copyBtn {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #e2e8f0;
+  padding: 0.5rem 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  transition: all 0.3s ease;
+}
+
+.copyBtn:hover {
+  background: rgba(59, 130, 246, 0.2);
+  border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* Flow Section */
+.flowSteps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.step {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid #3b82f6;
+  text-align: center;
+}
+
+.stepNumber {
+  width: 40px;
+  height: 40px;
+  background: #3b82f6;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 0 auto 1rem;
+}
+
+.step h4 {
+  color: #1e3a8a;
+  margin-bottom: 0.5rem;
+}
+
+.step p {
+  color: #64748b;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.result {
+  color: #3b82f6;
+  font-weight: 500;
+}
+
+/* Notes Section */
+.notesList {
+  list-style: none;
+  padding: 0;
+}
+
+.notesList li {
+  padding: 0.75rem 0 0.75rem 1.5rem;
+  position: relative;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.notesList li:before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: #10b981;
+  font-weight: bold;
+}
+
+.notesList code {
+  background: #f1f5f9;
+  padding: 0.2rem 0.5rem;
+  border-radius: 3px;
+  color: #1e293b;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header h1 {
+    font-size: 1.8rem;
+  }
+
+  .methodPath {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 0.5rem;
+  }
+
+  .endpointHeader {
+    flex-direction: column;
+    align-items: flex-start !important;
+  }
+
+  .description {
+    margin: 0 !important;
+    order: 3;
+  }
+
+  .expandBtn {
+    align-self: flex-end;
+  }
+
+  .method {
+    min-width: 50px;
+    font-size: 0.8rem;
+    padding: 0.3rem 0.6rem;
+  }
+
+  .path {
+    font-size: 0.85rem;
+  }
+
+  .paramTable {
+    font-size: 0.85rem;
+  }
+
+  .paramTable th,
+  .paramTable td {
+    padding: 0.5rem;
+  }
+
+  .codeBlock pre {
+    padding: 1rem;
+    font-size: 0.75rem;
+  }
+
+  .flowSteps {
+    grid-template-columns: 1fr;
+  }
+
+  .authTypes {
+    grid-template-columns: 1fr;
+  }
+}

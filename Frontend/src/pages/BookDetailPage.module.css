@@ -1,0 +1,164 @@
+.detailPage {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-bottom: 2rem;
+}
+
+.contentWrapper {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+  margin: 2rem 0;
+}
+
+.coverSection {
+  display: flex;
+  justify-content: center;
+}
+
+.bookCover {
+  width: 280px;
+  height: 380px;
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-size: 4rem;
+  color: #1e40af;
+}
+
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.title {
+  font-size: 2rem;
+  color: #1e40af;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.metaGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+.metaItem {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: #f8fafc;
+  border-radius: 0.5rem;
+  border-left: 3px solid #1e40af;
+}
+
+.metaIcon {
+  width: 24px;
+  height: 24px;
+  color: #1e40af;
+  flex-shrink: 0;
+}
+
+.metaItem p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.metaItem h4 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 1rem;
+}
+
+.publisherInfo {
+  padding: 1rem;
+  background-color: #f8fafc;
+  border-radius: 0.5rem;
+}
+
+.publisherInfo p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.publisherInfo h4 {
+  margin: 0.5rem 0 0;
+  color: #1e293b;
+}
+
+.isbnInfo {
+  padding: 1rem;
+  background-color: #1e293b;
+  border-radius: 0.5rem;
+}
+
+.isbnInfo p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 0.875rem;
+}
+
+.isbnInfo code {
+  display: block;
+  color: #10b981;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+.description {
+  line-height: 1.8;
+  color: #475569;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.additionalInfo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+}
+
+.additionalInfo > div {
+  padding: 1rem;
+  background-color: #f0f9ff;
+  border-radius: 0.5rem;
+}
+
+.additionalInfo p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.875rem;
+}
+
+.additionalInfo h4 {
+  margin: 0.5rem 0 0;
+  color: #1e293b;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .contentWrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .bookCover {
+    width: 100%;
+    height: 300px;
+  }
+
+  .title {
+    font-size: 1.5rem;
+  }
+
+  .metaGrid {
+    grid-template-columns: 1fr;
+  }
+}
